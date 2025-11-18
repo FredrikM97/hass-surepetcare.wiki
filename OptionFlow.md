@@ -1,3 +1,4 @@
+# Customize Flap position name
 It is possible to customize the Position value (all flap devices). This mean that instead of Inside/Outside,or any other translation provided in the field, the user can manually change these. With the OptionFlow within the integration the user can select the related device and modify the ´LOCATION_INSIDE´/´LOCATION_OUTSIDE´ fields. This will allow multiple devices to have different naming conventions
 
 **Note** that this is an alternative solution to the [template example](https://github.com/FredrikM97/hass-surepetcare/wiki/Templates#custom-sensor-naming-for-pet-position)
