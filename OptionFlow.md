@@ -19,3 +19,10 @@ This change is then reflected in the sensor UI:
 It is **important** to note that this feature can break if the user manually change the position of the pet. Therefore, there is a ´Manual Properties´ provided in the OptionFlow that is the default setting if `device_id` is missing. Otherwise it will show unknown status.
  
 ---
+
+# Polling speed
+
+Some users might want to configure the default polling speed from 300 seconds. In the OptionFlow this is possible to configure per device.
+Be careful to reduce this number to much so you don't get blocked by the API. Respect the API and don't spam the servers with unnecessary requests if possible.
+
+<img alt="image" src="https://github.com/user-attachments/assets/890e315f-50c0-4d5b-96e1-04ff64b412ed"  width="30%" />   
