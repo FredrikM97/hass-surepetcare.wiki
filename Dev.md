@@ -14,7 +14,7 @@ unzip surepetcare-dev.zip "hass-surepetcare-dev/custom_components/*" -d /tmp/sur
 
 Copy it to the config folder (overwrite if needed)
 ```bash
-cp -r /tmp/surepetcare/hass-surepetcare-dev/custom_components/* /config/custom_components/
+cp -r /tmp/surepetcare/hass-surepetcare-dev/custom_components/* config/custom_components/
 ``` 
 Restart Home Assistant. Verify installation 
 ```bash 
