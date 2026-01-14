@@ -1,22 +1,30 @@
 # Install Dev branch
 HACS ZIP releases cannot use branches, so manual installation is required; the manifest contains version and requirements.
 
-To install the dev branch of `FredrikM97/hass-surepetcare` in Home Assistant.
-Download the zip.
-```bash 
-curl -L -o surepetcare-dev.zip https://github.com/FredrikM97/hass-surepetcare/archive/refs/heads/dev.zip
-```
+## Installation
 
-Extract the custom component folder 
-```bash 
-unzip surepetcare-dev.zip "hass-surepetcare-dev/custom_components/*" -d /tmp/surepetcare
-```
+Change `BRANCH="dev"` to your desired branch (`main`, `staging`, etc.), then run:
 
-Copy it to the config folder (overwrite if needed)
 ```bash
-cp -r /tmp/surepetcare/hass-surepetcare-dev/custom_components/* config/custom_components/
-``` 
-Restart Home Assistant. Verify installation 
-```bash 
-cat /config/custom_components/surepetcare/manifest.json
+BRANCH="dev"
+curl -L -f -o /tmp/surepcha.zip "https://github.com/FredrikM97/hass-surepetcare/archive/refs/heads/$BRANCH.zip"
+mkdir -p /tmp/surepcha-extract
+unzip -q /tmp/surepcha.zip -d /tmp/surepcha-extract
+mkdir -p config/custom_components
+SOURCE=$(find /tmp/surepcha-extract -name surepcha -type d)
+rm -rf config/custom_components/surepcha
+cp -r "$SOURCE" config/custom_components/surepcha
+rm -rf /tmp/surepcha.zip /tmp/surepcha-extract
+```
+
+## Next Steps
+
+1. Restart Home Assistant
+2. **Settings → Devices & Services → Create Automation**
+3. Search for "Sure Petcare" and add the integration
+
+## Verify
+
+```bash
+cat config/custom_components/surepcha/manifest.json
 ```
