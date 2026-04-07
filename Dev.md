@@ -1,12 +1,12 @@
-# Install Dev branch
+# Install main branch
 HACS ZIP releases cannot use branches, so manual installation is required; the manifest contains version and requirements.
 
 ## Installation
 
-Change `BRANCH="dev"` to your desired branch (`main`, `staging`, etc.), then run:
+Change `BRANCH="main"` to your desired branch (`main`, `staging`, etc.), then run:
 
 ```bash
-BRANCH="dev"
+BRANCH="main"
 curl -L -f -o /tmp/surepcha.zip "https://github.com/FredrikM97/hass-surepetcare/archive/refs/heads/$BRANCH.zip"
 mkdir -p /tmp/surepcha-extract
 unzip -q /tmp/surepcha.zip -d /tmp/surepcha-extract
