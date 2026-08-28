@@ -40,3 +40,22 @@ The configuration can look like:
 <img width="488" height="868" alt="image" src="https://github.com/user-attachments/assets/bb3fc395-a610-4542-b960-5cf6e17ba269" />
 
 Ignore tariffs. Then save and this will show up on the pet device and provide daily feeding reports and reset the total amount at midnight.
+
+# Catch live events
+In release v2.2.4 timeline events is added. This allow to track pet events. To get an idea of the events this automation can be used.
+
+```
+alias: Track SurePetCare Events
+description: Log all events from surepcha_events
+triggers:
+  - trigger: event
+    event_type: surepcha_timeline_event
+actions:
+  - action: logbook.log
+    data:
+      name: SurePetCare Event
+      message: |
+        {{ trigger.event.data }}
+mode: queued
+
+``` 
